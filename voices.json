@@ -4,12 +4,12 @@
   "id": "CwhRBWXzGAHq8TQ4Fs17",
   "category": "premade",
   "labels": {
-   "descriptive": "classy",
-   "use_case": "conversational",
-   "accent": "american",
    "gender": "male",
+   "accent": "american",
+   "use_case": "conversational",
    "age": "middle_aged",
-   "language": "en"
+   "language": "en",
+   "descriptive": "classy"
   },
   "description": "Easy going and perfect for casual conversations."
  },
@@ -18,12 +18,12 @@
   "id": "EXAVITQu4vr4xnSDxMaL",
   "category": "premade",
   "labels": {
-   "descriptive": "professional",
-   "use_case": "entertainment_tv",
-   "accent": "american",
    "gender": "female",
+   "accent": "american",
+   "use_case": "entertainment_tv",
    "age": "young",
-   "language": "en"
+   "language": "en",
+   "descriptive": "professional"
   },
   "description": "Young adult woman with a confident and warm, mature quality and a reassuring, professional tone."
  },
@@ -32,12 +32,12 @@
   "id": "FGY2WhTYpPnrIDTdsKH5",
   "category": "premade",
   "labels": {
-   "descriptive": "sassy",
-   "use_case": "social_media",
-   "accent": "american",
    "gender": "female",
+   "accent": "american",
+   "use_case": "social_media",
    "age": "young",
-   "language": "en"
+   "language": "en",
+   "descriptive": "sassy"
   },
   "description": "This young adult female voice delivers sunny enthusiasm with a quirky attitude."
  },
@@ -46,12 +46,12 @@
   "id": "IKne3meq5aSn9XLyUdCD",
   "category": "premade",
   "labels": {
-   "descriptive": "hyped",
-   "use_case": "conversational",
-   "accent": "australian",
    "gender": "male",
+   "accent": "australian",
+   "use_case": "conversational",
    "age": "young",
-   "language": "en"
+   "language": "en",
+   "descriptive": "hyped"
   },
   "description": "A young Australian male with a confident and energetic voice."
  },
@@ -60,12 +60,12 @@
   "id": "JBFqnCBsd6RMkjVDRZzb",
   "category": "premade",
   "labels": {
-   "descriptive": "mature",
-   "use_case": "narrative_story",
-   "accent": "british",
    "gender": "male",
+   "accent": "british",
+   "use_case": "narrative_story",
    "age": "middle_aged",
-   "language": "en"
+   "language": "en",
+   "descriptive": "mature"
   },
   "description": "Warm resonance that instantly captivates listeners."
  },
@@ -74,9 +74,9 @@
   "id": "N2lVS1w4EtoT3dr4eOWO",
   "category": "premade",
   "labels": {
-   "use_case": "characters_animation",
    "gender": "male",
    "accent": "american",
+   "use_case": "characters_animation",
    "age": "middle_aged",
    "language": "en"
   },
@@ -87,12 +87,12 @@
   "id": "SAz9YHcvj6GT2YYXdXww",
   "category": "premade",
   "labels": {
-   "descriptive": "calm",
-   "use_case": "conversational",
-   "accent": "american",
    "gender": "neutral",
+   "accent": "american",
+   "use_case": "conversational",
    "age": "middle_aged",
-   "language": "en"
+   "language": "en",
+   "descriptive": "calm"
   },
   "description": "A relaxed, neutral voice ready for narrations or conversational projects."
  },
@@ -101,12 +101,12 @@
   "id": "SOYHLrjzK2X1ezoPC6cr",
   "category": "premade",
   "labels": {
-   "descriptive": "rough",
-   "use_case": "characters_animation",
-   "accent": "american",
    "gender": "male",
+   "accent": "american",
+   "use_case": "characters_animation",
    "age": "young",
-   "language": "en"
+   "language": "en",
+   "descriptive": "rough"
   },
   "description": "An animated warrior ready to charge forward."
  },
@@ -115,12 +115,12 @@
   "id": "TX3LPaxmHKxFdv7VOQHJ",
   "category": "premade",
   "labels": {
-   "descriptive": "confident",
-   "use_case": "social_media",
-   "accent": "american",
    "gender": "male",
+   "accent": "american",
+   "use_case": "social_media",
    "age": "young",
-   "language": "en"
+   "language": "en",
+   "descriptive": "confident"
   },
   "description": "A young adult with energy and warmth - suitable for reels and shorts."
  },
@@ -129,12 +129,12 @@
   "id": "Xb7hH8MSUJpSbSDYk0k2",
   "category": "premade",
   "labels": {
-   "descriptive": "professional",
-   "use_case": "informative_educational",
-   "accent": "british",
    "gender": "female",
+   "accent": "british",
+   "use_case": "informative_educational",
    "age": "middle_aged",
-   "language": "en"
+   "language": "en",
+   "descriptive": "professional"
   },
   "description": "Clear and engaging, friendly woman with a British accent suitable for e-learning."
  },
@@ -143,12 +143,12 @@
   "id": "XrExE9yKIg1WjnnlVkGX",
   "category": "premade",
   "labels": {
-   "descriptive": "upbeat",
-   "use_case": "informative_educational",
-   "accent": "american",
    "gender": "female",
+   "accent": "american",
+   "use_case": "informative_educational",
    "age": "middle_aged",
-   "language": "en"
+   "language": "en",
+   "descriptive": "upbeat"
   },
   "description": "A professional woman with a pleasing alto pitch. Suitable for many use cases."
  },
@@ -157,12 +157,12 @@
   "id": "bIHbv24MWmeRgasZH58o",
   "category": "premade",
   "labels": {
-   "descriptive": "chill",
-   "use_case": "conversational",
-   "accent": "american",
    "gender": "male",
+   "accent": "american",
+   "use_case": "conversational",
    "age": "young",
-   "language": "en"
+   "language": "en",
+   "descriptive": "chill"
   },
   "description": "Conversational and laid back."
  },
@@ -171,12 +171,12 @@
   "id": "cgSgspJ2msm6clMCkdW9",
   "category": "premade",
   "labels": {
-   "descriptive": "cute",
-   "use_case": "conversational",
-   "accent": "american",
    "gender": "female",
+   "accent": "american",
+   "use_case": "conversational",
    "age": "young",
-   "language": "en"
+   "language": "en",
+   "descriptive": "cute"
   },
   "description": "Young and popular, this playful American female voice is perfect for trendy content."
  },
@@ -185,12 +185,12 @@
   "id": "cjVigY5qzO86Huf0OWal",
   "category": "premade",
   "labels": {
-   "descriptive": "classy",
-   "use_case": "conversational",
-   "accent": "american",
    "gender": "male",
+   "accent": "american",
+   "use_case": "conversational",
    "age": "middle_aged",
-   "language": "en"
+   "language": "en",
+   "descriptive": "classy"
   },
   "description": "A smooth tenor pitch from a man in his 40s - perfect for agentic use cases."
  },
@@ -199,12 +199,12 @@
   "id": "hpp4J3VqNfWAUOO0d1Us",
   "category": "premade",
   "labels": {
-   "descriptive": "professional",
-   "use_case": "informative_educational",
-   "accent": "american",
    "gender": "female",
+   "accent": "american",
+   "use_case": "informative_educational",
    "age": "middle_aged",
-   "language": "en"
+   "language": "en",
+   "descriptive": "professional"
   },
   "description": "This voice is warm, bright, and professional, characterized by a Standard American accent and a polished, narrative quality. It features a medium-high pitch with crisp diction and a deliberate, rhythmic pace that makes it highly intelligible and engaging for long-form listening."
  },
@@ -213,12 +213,12 @@
   "id": "iP95p4xoKVk53GoZ742B",
   "category": "premade",
   "labels": {
-   "descriptive": "casual",
-   "use_case": "conversational",
-   "accent": "american",
    "gender": "male",
+   "accent": "american",
+   "use_case": "conversational",
    "age": "middle_aged",
-   "language": "en"
+   "language": "en",
+   "descriptive": "casual"
   },
   "description": "Natural and real, this down-to-earth voice is great across many use-cases."
  },
@@ -227,12 +227,12 @@
   "id": "nPczCjzI2devNBz1zQrb",
   "category": "premade",
   "labels": {
-   "descriptive": "classy",
-   "use_case": "social_media",
-   "accent": "american",
    "gender": "male",
+   "accent": "american",
+   "use_case": "social_media",
    "age": "middle_aged",
-   "language": "en"
+   "language": "en",
+   "descriptive": "classy"
   },
   "description": "Middle-aged man with a resonant and comforting tone. Great for narrations and advertisements."
  },
@@ -241,12 +241,12 @@
   "id": "onwK4e9ZLuTAKqWW03F9",
   "category": "premade",
   "labels": {
-   "descriptive": "formal",
-   "use_case": "informative_educational",
-   "accent": "british",
    "gender": "male",
+   "accent": "british",
+   "use_case": "informative_educational",
    "age": "middle_aged",
-   "language": "en"
+   "language": "en",
+   "descriptive": "formal"
   },
   "description": "A strong voice perfect for delivering a professional broadcast or news story."
  },
@@ -255,12 +255,12 @@
   "id": "pFZP5JQG7iQjIQuC4Bku",
   "category": "premade",
   "labels": {
-   "descriptive": "confident",
-   "use_case": "informative_educational",
-   "accent": "british",
    "gender": "female",
+   "accent": "british",
+   "use_case": "informative_educational",
    "age": "middle_aged",
-   "language": "en"
+   "language": "en",
+   "descriptive": "confident"
   },
   "description": "Velvety British female voice delivers news and narrations with warmth and clarity."
  },
@@ -269,9 +269,9 @@
   "id": "pNInz6obpgDQGcFmaJgB",
   "category": "premade",
   "labels": {
-   "use_case": "social_media",
    "gender": "male",
    "accent": "american",
+   "use_case": "social_media",
    "age": "middle_aged",
    "language": "en"
   },
@@ -282,56 +282,14 @@
   "id": "pqHfZKP75CvOlQylNhV4",
   "category": "premade",
   "labels": {
-   "descriptive": "crisp",
-   "use_case": "advertisement",
-   "accent": "american",
    "gender": "male",
+   "accent": "american",
+   "use_case": "advertisement",
    "age": "old",
-   "language": "en"
+   "language": "en",
+   "descriptive": "crisp"
   },
   "description": "Friendly and comforting voice ready to narrate your stories."
- },
- {
-  "name": "Aaron - Conversational American Male",
-  "id": "B6uUx2p7cRgxseOUyP6P",
-  "category": "professional",
-  "labels": {
-   "descriptive": "casual",
-   "language": "en",
-   "gender": "male",
-   "age": "young",
-   "accent": "us midwest",
-   "use_case": "conversational"
-  },
-  "description": "Youthful, earnest American male voice with natural boy-next-door charm. Bright, energetic, and conversational with an authentic, relatable quality — the friendly young hero type. Perfect for animation, video game characters, explainers, tech content, teen and young adult audiobooks, and upbeat commercials. Clean studio recording from a professional video producer. Neutral American accent."
- },
- {
-  "name": "DYLO - Dark Anime Hero",
-  "id": "JjsQrIrIBD6TZ656NQfi",
-  "category": "professional",
-  "labels": {
-   "descriptive": "intense",
-   "age": "young",
-   "language": "en",
-   "gender": "male",
-   "accent": "american",
-   "use_case": "characters_animation"
-  },
-  "description": "Young adult male, fierce voice."
- },
- {
-  "name": "Dorian - Expressive Young man",
-  "id": "PBHwEnXdzx0yfhIO2UCH",
-  "category": "professional",
-  "labels": {
-   "descriptive": "casual",
-   "gender": "male",
-   "age": "young",
-   "language": "he",
-   "accent": "standard",
-   "use_case": "conversational"
-  },
-  "description": "A youthful, expressive male voice with a warm, natural, and conversational tone. Effortlessly shifts between humor, sincerity, excitement, and emotion. Relatable, charismatic, and engaging, with authentic delivery that feels like talking to a friend. Perfect for storytelling, narration, podcasts, and character-driven content."
  },
  {
   "name": "Danit - Natural Israeli Hebrew",
@@ -340,26 +298,26 @@
   "labels": {
    "descriptive": "casual",
    "age": "young",
-   "language": "he",
    "gender": "female",
    "accent": "standard",
-   "use_case": "informative_educational"
+   "use_case": "informative_educational",
+   "language": "he"
   },
   "description": "A native Israeli female voice speaking Hebrew in a natural, conversational style. Well suited to personal storytelling, podcasts, educational videos, and everyday dialogue. An approachable voice with an authentic Israeli accent and a personal, relatable delivery."
  },
  {
-  "name": "Itamar - Israeli Hebrew Narrator",
-  "id": "l7Q9rbdCC6j3J5dNlOOg",
+  "name": "DYLO - Dark Anime Hero",
+  "id": "JjsQrIrIBD6TZ656NQfi",
   "category": "professional",
   "labels": {
-   "descriptive": "crisp",
+   "descriptive": "intense",
+   "age": "young",
    "gender": "male",
-   "language": "he",
-   "age": "middle_aged",
-   "accent": "standard",
-   "use_case": "informative_educational"
+   "accent": "american",
+   "use_case": "characters_animation",
+   "language": "en"
   },
-  "description": "A native Israeli Hebrew speaker with a clear, natural male voice, measured pacing, and a conversational delivery. His distinctly Israeli sound suits educational videos, online courses, tutorials, explainers, and documentary-style narration. Professional and approachable, with subtle expression that makes detailed content easy to follow."
+  "description": "Young adult male, fierce voice."
  },
  {
   "name": "Edrin Silversong - The Curious Alchemist",
@@ -367,13 +325,41 @@
   "category": "professional",
   "labels": {
    "descriptive": "calm",
-   "gender": "male",
-   "language": "en",
    "age": "young",
+   "gender": "male",
    "accent": "american",
-   "use_case": "characters_animation"
+   "use_case": "characters_animation",
+   "language": "en"
   },
   "description": "A teenage alchemist whose journey is as much inward as it is out in the mysterious lands he explores. His personality is a blend of curiosity, resilience, and compassion, shaped by his transformative journey from a young, ambitious seeker of power to a wise, reflective soul. Resilient, brave, compassionate, kind, inquisitive, intelligent, humble, reflective, and spiritually grounded."
+ },
+ {
+  "name": "Dorian - Expressive Young man",
+  "id": "PBHwEnXdzx0yfhIO2UCH",
+  "category": "professional",
+  "labels": {
+   "descriptive": "casual",
+   "age": "young",
+   "gender": "male",
+   "use_case": "conversational",
+   "accent": "standard",
+   "language": "he"
+  },
+  "description": "A youthful, expressive male voice with a warm, natural, and conversational tone. Effortlessly shifts between humor, sincerity, excitement, and emotion. Relatable, charismatic, and engaging, with authentic delivery that feels like talking to a friend. Perfect for storytelling, narration, podcasts, and character-driven content."
+ },
+ {
+  "name": "Itamar - Israeli Hebrew Narrator",
+  "id": "l7Q9rbdCC6j3J5dNlOOg",
+  "category": "professional",
+  "labels": {
+   "descriptive": "crisp",
+   "age": "middle_aged",
+   "gender": "male",
+   "use_case": "informative_educational",
+   "accent": "standard",
+   "language": "he"
+  },
+  "description": "A native Israeli Hebrew speaker with a clear, natural male voice, measured pacing, and a conversational delivery. His distinctly Israeli sound suits educational videos, online courses, tutorials, explainers, and documentary-style narration. Professional and approachable, with subtle expression that makes detailed content easy to follow."
  },
  {
   "name": "Little Dude II - Cartoon Character",
@@ -382,40 +368,26 @@
   "labels": {
    "descriptive": "confident",
    "age": "young",
-   "language": "en",
    "gender": "male",
    "accent": "american",
-   "use_case": "characters_animation"
+   "use_case": "characters_animation",
+   "language": "en"
   },
   "description": "A high-pitched, energetic cartoon-style voice with a playful, mischievous edge.\nThe delivery has a light Southern drawl, giving the voice a quirky regional flavor and a hint of friendly rural warmth.\nExpressive emphasis, comedic timing, and exaggerated intonation patterns make the voice perfect for humorous characters, sidekicks, or whimsical narrators.\nBright, fast, and slightly raspy at the top end, elongated vowels, and lively emotional swings."
  },
  {
-  "name": "Austin Boy",
-  "id": "Xb3zeLrTi6F4ziIcXdwk",
+  "name": "Aaron - Conversational American Male",
+  "id": "B6uUx2p7cRgxseOUyP6P",
   "category": "professional",
   "labels": {
-   "descriptive": "soft",
-   "language": "en",
-   "gender": "male",
+   "descriptive": "casual",
    "age": "young",
-   "accent": "american",
-   "use_case": "characters_animation"
-  },
-  "description": "A young American timid orphan boy. Tone is soft. Voice works well for characters & Animation."
- },
- {
-  "name": "Bholu – Cute, Innocent Kids Character",
-  "id": "5krdMTA5HonvWAlY2vSx",
-  "category": "professional",
-  "labels": {
-   "descriptive": "cute",
-   "language": "hi",
    "gender": "male",
-   "age": "young",
-   "accent": "standard",
-   "use_case": "characters_animation"
+   "use_case": "conversational",
+   "accent": "us midwest",
+   "language": "en"
   },
-  "description": "Bubbly, wide-eyed, and full of wonder — Bholu reacts to everything like it's the first time, peaking with genuine excitement at just the right moments. His animated delivery brings warmth and charm to every scene without ever feeling exaggerated for its own sake. Built for cartoons, kids shows, animated series, and children's storytelling content. Ideal for animation studios, kids content platforms, and family entertainment brands."
+  "description": "Youthful, earnest American male voice with natural boy-next-door charm. Bright, energetic, and conversational with an authentic, relatable quality — the friendly young hero type. Perfect for animation, video game characters, explainers, tech content, teen and young adult audiobooks, and upbeat commercials. Clean studio recording from a professional video producer. Neutral American accent."
  },
  {
   "name": "Manni - Youthful Know-It-All",
@@ -425,11 +397,39 @@
    "descriptive": "excited",
    "age": "young",
    "gender": "neutral",
-   "language": "de",
    "accent": "standard",
-   "use_case": "characters_animation"
+   "use_case": "characters_animation",
+   "language": "de"
   },
   "description": "A young voice that is absolutely certain to be the smartest person in any room. Think precocious boy detective meets unreliable narrator: breathlessly breaking the fourth wall, imitating witnesses, shifting from whispered stakeout commentary to full theatrical courtroom drama in a single breath. Equal parts Sherlock and class clown who doesn't know he's funny. Delivers rapid-fire deductions, stumbles over his own bravado, gets genuinely tender when he thinks nobody's listening. German. Young."
+ },
+ {
+  "name": "Austin Boy",
+  "id": "Xb3zeLrTi6F4ziIcXdwk",
+  "category": "professional",
+  "labels": {
+   "descriptive": "soft",
+   "age": "young",
+   "gender": "male",
+   "use_case": "characters_animation",
+   "accent": "american",
+   "language": "en"
+  },
+  "description": "A young American timid orphan boy. Tone is soft. Voice works well for characters & Animation."
+ },
+ {
+  "name": "Bholu – Cute, Innocent Kids Character",
+  "id": "5krdMTA5HonvWAlY2vSx",
+  "category": "professional",
+  "labels": {
+   "descriptive": "cute",
+   "age": "young",
+   "gender": "male",
+   "accent": "standard",
+   "use_case": "characters_animation",
+   "language": "hi"
+  },
+  "description": "Bubbly, wide-eyed, and full of wonder — Bholu reacts to everything like it's the first time, peaking with genuine excitement at just the right moments. His animated delivery brings warmth and charm to every scene without ever feeling exaggerated for its own sake. Built for cartoons, kids shows, animated series, and children's storytelling content. Ideal for animation studios, kids content platforms, and family entertainment brands."
  },
  {
   "name": "Jett - Gritty, Spunky Young Hero",
@@ -439,25 +439,25 @@
    "descriptive": "hyped",
    "age": "young",
    "gender": "male",
-   "language": "en",
+   "use_case": "characters_animation",
    "accent": "american",
-   "use_case": "characters_animation"
+   "language": "en"
   },
   "description": "A young hero with a bit of an edge to him. He could fight demons or host your podcast!"
  },
  {
-  "name": "Max - USA Energetic Animated Cartoon",
-  "id": "467tX2b9Bky3cD6jXpNa",
+  "name": "Lukas - Excited youthful young man",
+  "id": "wSqOdjeNqDrHcoK0zorF",
   "category": "professional",
   "labels": {
    "descriptive": "excited",
-   "gender": "male",
    "age": "young",
-   "language": "en",
+   "gender": "male",
+   "use_case": "characters_animation",
    "accent": "american",
-   "use_case": "social_media"
+   "language": "en"
   },
-  "description": "Max is a high-energy, versatile American character voice engineered specifically for animation, social media, gaming, and dynamic commercial content. Delivering punchy articulation, vibrant dynamic range, and cinematic presence, Max is built to bring animated leads, zany cartoon heroes, and fast-paced social media promos to life. Recorded in a broadcast-spec booth with a pristine signal chain for zero-lag, studio-grade renders every time."
+  "description": "Young man with a lot of passion and excitement in tone, happy, hopeful and confident. Good for characters and catchy Socil Media narration. "
  },
  {
   "name": "Michael Dalton - Modern Male Lead",
@@ -466,10 +466,10 @@
   "labels": {
    "descriptive": "upbeat",
    "age": "young",
-   "language": "en",
    "gender": "male",
+   "use_case": "characters_animation",
    "accent": "american",
-   "use_case": "characters_animation"
+   "language": "en"
   },
   "description": "Cool, charismatic, all-American 20-something voice with natural confidence, subtle emotional depth, and a grounded, relatable tone. Ideal for audiobooks, video games, animation, and character-driven content — especially young male leads, teen protagonists, athletes, high school or college students, and coming-of-age stories. Perfect for storytelling, dialogue, and voiceover projects that need a modern, cinematic feel with just the right edge."
  },
@@ -480,26 +480,12 @@
   "labels": {
    "descriptive": "hyped",
    "age": "young",
-   "language": "en",
    "gender": "male",
    "accent": "american",
-   "use_case": "characters_animation"
+   "use_case": "characters_animation",
+   "language": "en"
   },
   "description": "Bright, mid-high young male with tons of energy and personality. Perfect for anime-style protagonists and main leads. He can be goofy and nerdy one moment, then loud, proud and fully determined the next. Great for animation, video game heroes, quirky sidekicks, fan dubs and fun character content."
- },
- {
-  "name": "Lukas - Excited youthful young man",
-  "id": "wSqOdjeNqDrHcoK0zorF",
-  "category": "professional",
-  "labels": {
-   "descriptive": "excited",
-   "age": "young",
-   "language": "en",
-   "gender": "male",
-   "accent": "american",
-   "use_case": "characters_animation"
-  },
-  "description": "Young man with a lot of passion and excitement in tone, happy, hopeful and confident. Good for characters and catchy Socil Media narration. "
  },
  {
   "name": "Nimrod - Warm and Confident",
@@ -507,13 +493,27 @@
   "category": "professional",
   "labels": {
    "descriptive": "neutral",
-   "language": "he",
    "age": "middle_aged",
    "gender": "male",
+   "use_case": "narrative_story",
    "accent": "standard",
-   "use_case": "narrative_story"
+   "language": "he"
   },
   "description": "A natural, warm and confident Israeli male voice with clear native Hebrew pronunciation and an engaging, conversational tone.  Versatile and expressive, with a smooth, friendly delivery that works beautifully for storytelling, narration, commercials, educational content, podcasts and social media videos.  Authentic, approachable and professional, with a distinctly Israeli character."
+ },
+ {
+  "name": "Max - USA Energetic Animated Cartoon",
+  "id": "467tX2b9Bky3cD6jXpNa",
+  "category": "professional",
+  "labels": {
+   "descriptive": "excited",
+   "age": "young",
+   "gender": "male",
+   "use_case": "social_media",
+   "accent": "american",
+   "language": "en"
+  },
+  "description": "Max is a high-energy, versatile American character voice engineered specifically for animation, social media, gaming, and dynamic commercial content. Delivering punchy articulation, vibrant dynamic range, and cinematic presence, Max is built to bring animated leads, zany cartoon heroes, and fast-paced social media promos to life. Recorded in a broadcast-spec booth with a pristine signal chain for zero-lag, studio-grade renders every time."
  },
  {
   "name": "Noku ",
@@ -523,11 +523,25 @@
    "descriptive": "confident",
    "age": "middle_aged",
    "gender": "male",
-   "language": "en",
+   "use_case": "characters_animation",
    "accent": "american",
-   "use_case": "characters_animation"
+   "language": "en"
   },
   "description": "Inspired by a heroic male anime character. The main protagonist in an action-packed anime story or animated action cartoon."
+ },
+ {
+  "name": "Ryan - Calm, asmr, narration, social media.",
+  "id": "tJHJUEHzOkMoPmJJ5jo2",
+  "category": "professional",
+  "labels": {
+   "descriptive": "relaxed",
+   "age": "young",
+   "gender": "male",
+   "accent": "american",
+   "use_case": "narrative_story",
+   "language": "en"
+  },
+  "description": "Kevin’s voice is a gentle, calm American boy’s voice, perfect for storytelling. His soft, soothing tone creates a peaceful and comforting atmosphere that easily draws listeners into a story. With his warm and steady delivery, Kevin’s voice brings a sense of innocence and wonder, making every narrative feel intimate and engaging, perfect for captivating the audiences."
  },
  {
   "name": "Super VM – Ang Boses ng Pag-asa at mga Hindi Naririnig",
@@ -536,26 +550,12 @@
   "labels": {
    "descriptive": "hyped",
    "age": "young",
-   "language": "fil",
    "gender": "male",
+   "use_case": "characters_animation",
    "accent": "standard",
-   "use_case": "characters_animation"
+   "language": "fil"
   },
   "description": "He sounds like a brave  Super VoiceMaster with a heart full of dreams and a voice that cuts through silence.\nHis tone is bright, hopeful, and filled with emotional sincerity—like a man, who’s been quiet for a long time but finally found the courage to speak for himself and for others. Filipino, Voice Hero Hero, Cute But Brave, Tagalog VO, Young Narrator, Empowering, Inspiring Man, Real and Relatable, Superhero Voice."
- },
- {
-  "name": "Ryan - Calm, asmr, narration, social media.",
-  "id": "tJHJUEHzOkMoPmJJ5jo2",
-  "category": "professional",
-  "labels": {
-   "descriptive": "relaxed",
-   "gender": "male",
-   "language": "en",
-   "age": "young",
-   "accent": "american",
-   "use_case": "narrative_story"
-  },
-  "description": "Kevin’s voice is a gentle, calm American boy’s voice, perfect for storytelling. His soft, soothing tone creates a peaceful and comforting atmosphere that easily draws listeners into a story. With his warm and steady delivery, Kevin’s voice brings a sense of innocence and wonder, making every narrative feel intimate and engaging, perfect for captivating the audiences."
  },
  {
   "name": "Teddy Twinkle - Cute Cartoon Boy",
@@ -565,9 +565,9 @@
    "descriptive": "cute",
    "age": "young",
    "gender": "male",
-   "language": "en",
    "accent": "american",
-   "use_case": "characters_animation"
+   "use_case": "characters_animation",
+   "language": "en"
   },
   "description": "A sweet, playful, and adorable little cartoon boy inspired by popular kids' characters. He is kind, cheerful, and lovable. Ideal for children's animations, kids' audiobooks, storybook apps, educational content, and social media."
  },
@@ -578,10 +578,10 @@
   "labels": {
    "descriptive": "neutral",
    "age": "young",
-   "language": "en",
    "gender": "male",
    "accent": "american",
-   "use_case": "characters_animation"
+   "use_case": "characters_animation",
+   "language": "en"
   },
   "description": "Youthful, expressive anime protagonist voice with natural charm, curiosity, determination, and emotion. Versatile from casual, playful dialogue to intense battles, dramatic speeches, heartfelt scenes, and emotional moments. Perfect for anime, animation, games, RPGs, visual novels, storytelling, and character skits. Ideal for young heroes, adventurous protagonists, energetic leads, aspiring warriors, supernatural characters, and relatable anime characters."
  },
@@ -591,11 +591,11 @@
   "category": "professional",
   "labels": {
    "descriptive": "cute",
-   "language": "en",
    "age": "young",
    "gender": "male",
    "accent": "american",
-   "use_case": "characters_animation"
+   "use_case": "characters_animation",
+   "language": "en"
   },
   "description": "A very Young voice with an energetic, playful. Perfect for cartoons, animation, anime dubbing, video games, children's content,  videos, narration, and character acting. Ideal for kid characters, young heroes, mischievous boys, and expressive character performances."
  },
@@ -605,11 +605,11 @@
   "category": "professional",
   "labels": {
    "descriptive": "modulated",
-   "gender": "male",
-   "language": "hi",
    "age": "young",
+   "gender": "male",
+   "use_case": "characters_animation",
    "accent": "standard",
-   "use_case": "characters_animation"
+   "language": "hi"
   },
   "description": "Quirky, energetic, playful, Vardan brings cheerful mischief to every line, sounding like a genuine cartoon hero kids actually root for. Built for animated series, kids' show dubbing, children's audiobooks, mobile game characters, and school learning apps. "
  }
