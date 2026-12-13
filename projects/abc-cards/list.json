@@ -2309,6 +2309,435 @@
    "settings": {
     "stability": 0.6
    }
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "hem",
+   "text": "hem"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "cam",
+   "text": "cam"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "mes",
+   "text": "mes"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "sem",
+   "text": "sem"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "med",
+   "text": "med"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "cad",
+   "text": "cad"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "tes",
+   "text": "tes"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "wof",
+   "text": "wof"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "kof",
+   "text": "kof"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "wif",
+   "text": "wif"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "fik",
+   "text": "fik"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "rok",
+   "text": "rok"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "wik",
+   "text": "wik"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "fok",
+   "text": "fok"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "wok",
+   "text": "wok"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "rof",
+   "text": "rof"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "rik",
+   "text": "rik"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "rif",
+   "text": "rif"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "kif",
+   "text": "kif"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "jux",
+   "text": "jux"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "vux",
+   "text": "vux"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "juv",
+   "text": "juv"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "vul",
+   "text": "vul"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "jul",
+   "text": "jul"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "zoth",
+   "text": "zoth"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "zoch",
+   "text": "zoch"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "thash",
+   "text": "thash"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "phuth",
+   "text": "phuth"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "cheth",
+   "text": "cheth"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "zith",
+   "text": "zith"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "shuth",
+   "text": "shuth"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "thosh",
+   "text": "thosh"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "thush",
+   "text": "thush"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "sadge",
+   "text": "sadge"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "pung",
+   "text": "pung"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "lenk",
+   "text": "lenk"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "hutch",
+   "text": "hutch"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "hidge",
+   "text": "hidge"
+  },
+  {
+   "type": "tts",
+   "voice": "Sarah",
+   "model": "eleven_v3",
+   "seed": 42,
+   "settings": {
+    "stability": 0.6
+   },
+   "file": "sedge",
+   "text": "sedge"
   }
  ]
 }
